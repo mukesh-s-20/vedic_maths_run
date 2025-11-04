@@ -1,0 +1,2313 @@
+{
+  "Ekadhikena Purvena": [
+    {
+      "q": "75\u00b2",
+      "options": [
+        5575,
+        5625,
+        5550
+      ],
+      "answer": 5625,
+      "steps": [
+        "Split 75 as 7 and 5.",
+        "Compute 7\u00d7(7+1) = 56.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "45\u00b2",
+      "options": [
+        1975,
+        2025,
+        1950
+      ],
+      "answer": 2025,
+      "steps": [
+        "Split 45 as 4 and 5.",
+        "Compute 4\u00d7(4+1) = 20.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "95\u00b2",
+      "options": [
+        8925,
+        8975,
+        9025
+      ],
+      "answer": 9025,
+      "steps": [
+        "Split 95 as 9 and 5.",
+        "Compute 9\u00d7(9+1) = 90.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "55\u00b2",
+      "options": [
+        3025,
+        3000,
+        3100
+      ],
+      "answer": 3025,
+      "steps": [
+        "Split 55 as 5 and 5.",
+        "Compute 5\u00d7(5+1) = 30.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "25\u00b2",
+      "options": [
+        650,
+        625,
+        700
+      ],
+      "answer": 625,
+      "steps": [
+        "Split 25 as 2 and 5.",
+        "Compute 2\u00d7(2+1) = 6.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "75\u00b2",
+      "options": [
+        5625,
+        5725,
+        5675
+      ],
+      "answer": 5625,
+      "steps": [
+        "Split 75 as 7 and 5.",
+        "Compute 7\u00d7(7+1) = 56.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "75\u00b2",
+      "options": [
+        5625,
+        5700,
+        5650
+      ],
+      "answer": 5625,
+      "steps": [
+        "Split 75 as 7 and 5.",
+        "Compute 7\u00d7(7+1) = 56.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "15\u00b2",
+      "options": [
+        300,
+        250,
+        225
+      ],
+      "answer": 225,
+      "steps": [
+        "Split 15 as 1 and 5.",
+        "Compute 1\u00d7(1+1) = 2.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "75\u00b2",
+      "options": [
+        5625,
+        5675,
+        5700
+      ],
+      "answer": 5625,
+      "steps": [
+        "Split 75 as 7 and 5.",
+        "Compute 7\u00d7(7+1) = 56.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "85\u00b2",
+      "options": [
+        7275,
+        7225,
+        7325
+      ],
+      "answer": 7225,
+      "steps": [
+        "Split 85 as 8 and 5.",
+        "Compute 8\u00d7(8+1) = 72.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "65\u00b2",
+      "options": [
+        4325,
+        4225,
+        4200
+      ],
+      "answer": 4225,
+      "steps": [
+        "Split 65 as 6 and 5.",
+        "Compute 6\u00d7(6+1) = 42.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "95\u00b2",
+      "options": [
+        9000,
+        9025,
+        9100
+      ],
+      "answer": 9025,
+      "steps": [
+        "Split 95 as 9 and 5.",
+        "Compute 9\u00d7(9+1) = 90.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "25\u00b2",
+      "options": [
+        650,
+        525,
+        625
+      ],
+      "answer": 625,
+      "steps": [
+        "Split 25 as 2 and 5.",
+        "Compute 2\u00d7(2+1) = 6.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "35\u00b2",
+      "options": [
+        1150,
+        1225,
+        1175
+      ],
+      "answer": 1225,
+      "steps": [
+        "Split 35 as 3 and 5.",
+        "Compute 3\u00d7(3+1) = 12.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "105\u00b2",
+      "options": [
+        10950,
+        11025,
+        10975
+      ],
+      "answer": 11025,
+      "steps": [
+        "Split 105 as 10 and 5.",
+        "Compute 10\u00d7(10+1) = 110.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "85\u00b2",
+      "options": [
+        7325,
+        7225,
+        7175
+      ],
+      "answer": 7225,
+      "steps": [
+        "Split 85 as 8 and 5.",
+        "Compute 8\u00d7(8+1) = 72.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "95\u00b2",
+      "options": [
+        8950,
+        9000,
+        9025
+      ],
+      "answer": 9025,
+      "steps": [
+        "Split 95 as 9 and 5.",
+        "Compute 9\u00d7(9+1) = 90.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "25\u00b2",
+      "options": [
+        625,
+        600,
+        725
+      ],
+      "answer": 625,
+      "steps": [
+        "Split 25 as 2 and 5.",
+        "Compute 2\u00d7(2+1) = 6.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "95\u00b2",
+      "options": [
+        9100,
+        9025,
+        8975
+      ],
+      "answer": 9025,
+      "steps": [
+        "Split 95 as 9 and 5.",
+        "Compute 9\u00d7(9+1) = 90.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "65\u00b2",
+      "options": [
+        4225,
+        4275,
+        4300
+      ],
+      "answer": 4225,
+      "steps": [
+        "Split 65 as 6 and 5.",
+        "Compute 6\u00d7(6+1) = 42.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    }
+  ],
+  "Nikhilam Sutra": [
+    {
+      "q": "98\u00d7102",
+      "options": [
+        10096,
+        9996,
+        9846
+      ],
+      "answer": 9996,
+      "steps": [
+        "Deviations: -2, 2",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "101\u00d797",
+      "options": [
+        9797,
+        9897,
+        9947
+      ],
+      "answer": 9797,
+      "steps": [
+        "Deviations: 1, -3",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "98\u00d7103",
+      "options": [
+        10144,
+        10294,
+        10094
+      ],
+      "answer": 10094,
+      "steps": [
+        "Deviations: -2, 3",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "96\u00d796",
+      "options": [
+        9216,
+        9016,
+        9166
+      ],
+      "answer": 9216,
+      "steps": [
+        "Deviations: -4, -4",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "102\u00d799",
+      "options": [
+        10298,
+        10098,
+        10148
+      ],
+      "answer": 10098,
+      "steps": [
+        "Deviations: 2, -1",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "103\u00d797",
+      "options": [
+        9791,
+        9991,
+        10141
+      ],
+      "answer": 9991,
+      "steps": [
+        "Deviations: 3, -3",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "96\u00d7101",
+      "options": [
+        9596,
+        9696,
+        9846
+      ],
+      "answer": 9696,
+      "steps": [
+        "Deviations: -4, 1",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "97\u00d7101",
+      "options": [
+        9897,
+        9797,
+        9647
+      ],
+      "answer": 9797,
+      "steps": [
+        "Deviations: -3, 1",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "96\u00d797",
+      "options": [
+        9162,
+        9212,
+        9312
+      ],
+      "answer": 9312,
+      "steps": [
+        "Deviations: -4, -3",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "97\u00d7103",
+      "options": [
+        10191,
+        9991,
+        10141
+      ],
+      "answer": 9991,
+      "steps": [
+        "Deviations: -3, 3",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "99\u00d7102",
+      "options": [
+        10098,
+        9898,
+        10148
+      ],
+      "answer": 10098,
+      "steps": [
+        "Deviations: -1, 2",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "99\u00d7101",
+      "options": [
+        9949,
+        9899,
+        9999
+      ],
+      "answer": 9999,
+      "steps": [
+        "Deviations: -1, 1",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "99\u00d798",
+      "options": [
+        9552,
+        9702,
+        9602
+      ],
+      "answer": 9702,
+      "steps": [
+        "Deviations: -1, -2",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "98\u00d798",
+      "options": [
+        9604,
+        9554,
+        9704
+      ],
+      "answer": 9604,
+      "steps": [
+        "Deviations: -2, -2",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "102\u00d7102",
+      "options": [
+        10554,
+        10404,
+        10604
+      ],
+      "answer": 10404,
+      "steps": [
+        "Deviations: 2, 2",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "98\u00d796",
+      "options": [
+        9458,
+        9408,
+        9208
+      ],
+      "answer": 9408,
+      "steps": [
+        "Deviations: -2, -4",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "99\u00d7102",
+      "options": [
+        9898,
+        10048,
+        10098
+      ],
+      "answer": 10098,
+      "steps": [
+        "Deviations: -1, 2",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "98\u00d796",
+      "options": [
+        9408,
+        9508,
+        9358
+      ],
+      "answer": 9408,
+      "steps": [
+        "Deviations: -2, -4",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "98\u00d798",
+      "options": [
+        9604,
+        9654,
+        9504
+      ],
+      "answer": 9604,
+      "steps": [
+        "Deviations: -2, -2",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "101\u00d7103",
+      "options": [
+        10603,
+        10553,
+        10403
+      ],
+      "answer": 10403,
+      "steps": [
+        "Deviations: 1, 3",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    }
+  ],
+  "Urdhva Tiryagbhyam": [
+    {
+      "q": "60\u00d750",
+      "options": [
+        3030,
+        3000,
+        2980
+      ],
+      "answer": 3000,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "74\u00d740",
+      "options": [
+        2960,
+        2990,
+        2940
+      ],
+      "answer": 2960,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "55\u00d773",
+      "options": [
+        4065,
+        4015,
+        4005
+      ],
+      "answer": 4015,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "81\u00d726",
+      "options": [
+        2156,
+        2126,
+        2106
+      ],
+      "answer": 2106,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "89\u00d726",
+      "options": [
+        2294,
+        2264,
+        2314
+      ],
+      "answer": 2314,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "21\u00d725",
+      "options": [
+        575,
+        525,
+        545
+      ],
+      "answer": 525,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "13\u00d782",
+      "options": [
+        1116,
+        1066,
+        1056
+      ],
+      "answer": 1066,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "26\u00d792",
+      "options": [
+        2402,
+        2392,
+        2342
+      ],
+      "answer": 2392,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "45\u00d781",
+      "options": [
+        3645,
+        3625,
+        3675
+      ],
+      "answer": 3645,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "78\u00d740",
+      "options": [
+        3120,
+        3110,
+        3170
+      ],
+      "answer": 3120,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "48\u00d779",
+      "options": [
+        3772,
+        3762,
+        3792
+      ],
+      "answer": 3792,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "23\u00d732",
+      "options": [
+        706,
+        756,
+        736
+      ],
+      "answer": 736,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "69\u00d788",
+      "options": [
+        6122,
+        6082,
+        6072
+      ],
+      "answer": 6072,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "42\u00d788",
+      "options": [
+        3646,
+        3696,
+        3676
+      ],
+      "answer": 3696,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "57\u00d729",
+      "options": [
+        1703,
+        1653,
+        1663
+      ],
+      "answer": 1653,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "45\u00d767",
+      "options": [
+        3015,
+        2995,
+        3045
+      ],
+      "answer": 3015,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "64\u00d755",
+      "options": [
+        3520,
+        3470,
+        3510
+      ],
+      "answer": 3520,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "45\u00d735",
+      "options": [
+        1565,
+        1605,
+        1575
+      ],
+      "answer": 1575,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "72\u00d779",
+      "options": [
+        5718,
+        5688,
+        5668
+      ],
+      "answer": 5688,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "98\u00d752",
+      "options": [
+        5096,
+        5086,
+        5066
+      ],
+      "answer": 5096,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    }
+  ],
+  "Paravartya Yojayet": [
+    {
+      "q": "69\u00d717",
+      "options": [
+        1143,
+        1133,
+        1173
+      ],
+      "answer": 1173,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "74\u00d775",
+      "options": [
+        5590,
+        5550,
+        5530
+      ],
+      "answer": 5550,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "24\u00d761",
+      "options": [
+        1484,
+        1504,
+        1464
+      ],
+      "answer": 1464,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "13\u00d764",
+      "options": [
+        812,
+        832,
+        772
+      ],
+      "answer": 832,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "69\u00d775",
+      "options": [
+        5195,
+        5235,
+        5175
+      ],
+      "answer": 5175,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "66\u00d753",
+      "options": [
+        3528,
+        3498,
+        3458
+      ],
+      "answer": 3498,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "25\u00d762",
+      "options": [
+        1590,
+        1520,
+        1550
+      ],
+      "answer": 1550,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "74\u00d752",
+      "options": [
+        3878,
+        3848,
+        3908
+      ],
+      "answer": 3848,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "46\u00d725",
+      "options": [
+        1120,
+        1090,
+        1150
+      ],
+      "answer": 1150,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "22\u00d729",
+      "options": [
+        668,
+        638,
+        698
+      ],
+      "answer": 638,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "11\u00d766",
+      "options": [
+        786,
+        726,
+        756
+      ],
+      "answer": 726,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "82\u00d757",
+      "options": [
+        4674,
+        4634,
+        4694
+      ],
+      "answer": 4674,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "71\u00d767",
+      "options": [
+        4697,
+        4757,
+        4787
+      ],
+      "answer": 4757,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "64\u00d722",
+      "options": [
+        1408,
+        1388,
+        1448
+      ],
+      "answer": 1408,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "32\u00d791",
+      "options": [
+        2872,
+        2912,
+        2892
+      ],
+      "answer": 2912,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "42\u00d786",
+      "options": [
+        3652,
+        3642,
+        3612
+      ],
+      "answer": 3612,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "51\u00d712",
+      "options": [
+        612,
+        592,
+        672
+      ],
+      "answer": 612,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "98\u00d794",
+      "options": [
+        9232,
+        9212,
+        9252
+      ],
+      "answer": 9212,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "21\u00d778",
+      "options": [
+        1578,
+        1608,
+        1638
+      ],
+      "answer": 1638,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    },
+    {
+      "q": "39\u00d799",
+      "options": [
+        3861,
+        3891,
+        3801
+      ],
+      "answer": 3861,
+      "steps": [
+        "Use reciprocal transformation to simplify.",
+        "Compute and adjust."
+      ],
+      "clue": "Paravartya: transform to easier numbers."
+    }
+  ],
+  "Yavadunam": [
+    {
+      "q": "79\u00b2",
+      "options": [
+        6191,
+        6241,
+        6261
+      ],
+      "answer": 6241,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "35\u00b2",
+      "options": [
+        1245,
+        1225,
+        1125
+      ],
+      "answer": 1225,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "53\u00b2",
+      "options": [
+        2829,
+        2859,
+        2809
+      ],
+      "answer": 2809,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "19\u00b2",
+      "options": [
+        381,
+        411,
+        361
+      ],
+      "answer": 361,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "60\u00b2",
+      "options": [
+        3620,
+        3600,
+        3650
+      ],
+      "answer": 3600,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "64\u00b2",
+      "options": [
+        4046,
+        4096,
+        4116
+      ],
+      "answer": 4096,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "96\u00b2",
+      "options": [
+        9216,
+        9116,
+        9246
+      ],
+      "answer": 9216,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "86\u00b2",
+      "options": [
+        7396,
+        7296,
+        7416
+      ],
+      "answer": 7396,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "37\u00b2",
+      "options": [
+        1319,
+        1399,
+        1369
+      ],
+      "answer": 1369,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "65\u00b2",
+      "options": [
+        4225,
+        4255,
+        4275
+      ],
+      "answer": 4225,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "15\u00b2",
+      "options": [
+        275,
+        225,
+        245
+      ],
+      "answer": 225,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "52\u00b2",
+      "options": [
+        2654,
+        2704,
+        2684
+      ],
+      "answer": 2704,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "51\u00b2",
+      "options": [
+        2621,
+        2701,
+        2601
+      ],
+      "answer": 2601,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "21\u00b2",
+      "options": [
+        411,
+        491,
+        441
+      ],
+      "answer": 441,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "24\u00b2",
+      "options": [
+        676,
+        576,
+        596
+      ],
+      "answer": 576,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "22\u00b2",
+      "options": [
+        484,
+        514,
+        584
+      ],
+      "answer": 484,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "23\u00b2",
+      "options": [
+        629,
+        499,
+        529
+      ],
+      "answer": 529,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "70\u00b2",
+      "options": [
+        4950,
+        4870,
+        4900
+      ],
+      "answer": 4900,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "60\u00b2",
+      "options": [
+        3650,
+        3600,
+        3620
+      ],
+      "answer": 3600,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    },
+    {
+      "q": "79\u00b2",
+      "options": [
+        6341,
+        6241,
+        6271
+      ],
+      "answer": 6241,
+      "steps": [
+        "Scale relative to nearest base.",
+        "Compute via complements."
+      ],
+      "clue": "Yavadunam: proportional trick to compute squares."
+    }
+  ],
+  "Anurupyena": [
+    {
+      "q": "66\u00d741",
+      "options": [
+        2766,
+        2706,
+        2731
+      ],
+      "answer": 2706,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "98\u00d739",
+      "options": [
+        3807,
+        3852,
+        3822
+      ],
+      "answer": 3822,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "61\u00d744",
+      "options": [
+        2744,
+        2669,
+        2684
+      ],
+      "answer": 2684,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "36\u00d763",
+      "options": [
+        2293,
+        2268,
+        2328
+      ],
+      "answer": 2268,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "80\u00d773",
+      "options": [
+        5840,
+        5810,
+        5825
+      ],
+      "answer": 5840,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "23\u00d736",
+      "options": [
+        853,
+        768,
+        828
+      ],
+      "answer": 828,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "80\u00d750",
+      "options": [
+        4000,
+        4060,
+        4025
+      ],
+      "answer": 4000,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "52\u00d777",
+      "options": [
+        3944,
+        4029,
+        4004
+      ],
+      "answer": 4004,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "18\u00d765",
+      "options": [
+        1170,
+        1110,
+        1155
+      ],
+      "answer": 1170,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "36\u00d744",
+      "options": [
+        1584,
+        1554,
+        1599
+      ],
+      "answer": 1584,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "57\u00d725",
+      "options": [
+        1425,
+        1395,
+        1450
+      ],
+      "answer": 1425,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "77\u00d734",
+      "options": [
+        2648,
+        2618,
+        2633
+      ],
+      "answer": 2618,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "82\u00d796",
+      "options": [
+        7902,
+        7872,
+        7887
+      ],
+      "answer": 7872,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "88\u00d765",
+      "options": [
+        5695,
+        5780,
+        5720
+      ],
+      "answer": 5720,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "41\u00d787",
+      "options": [
+        3592,
+        3567,
+        3627
+      ],
+      "answer": 3567,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "53\u00d786",
+      "options": [
+        4558,
+        4498,
+        4543
+      ],
+      "answer": 4558,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "25\u00d792",
+      "options": [
+        2275,
+        2300,
+        2330
+      ],
+      "answer": 2300,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "46\u00d726",
+      "options": [
+        1196,
+        1221,
+        1166
+      ],
+      "answer": 1196,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "39\u00d778",
+      "options": [
+        3102,
+        3027,
+        3042
+      ],
+      "answer": 3042,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    },
+    {
+      "q": "63\u00d790",
+      "options": [
+        5655,
+        5730,
+        5670
+      ],
+      "answer": 5670,
+      "steps": [
+        "Scale numbers to make multiplication easy.",
+        "Use proportion to adjust."
+      ],
+      "clue": "Anurupyena: scale using proportion."
+    }
+  ],
+  "Shunyam Samyasamuccaye": [
+    {
+      "q": "15\u00d781",
+      "options": [
+        1155,
+        1215,
+        1185
+      ],
+      "answer": 1215,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "67\u00d739",
+      "options": [
+        2613,
+        2633,
+        2573
+      ],
+      "answer": 2613,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "17\u00d713",
+      "options": [
+        161,
+        221,
+        241
+      ],
+      "answer": 221,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "87\u00d761",
+      "options": [
+        5247,
+        5277,
+        5307
+      ],
+      "answer": 5307,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "20\u00d712",
+      "options": [
+        240,
+        210,
+        200
+      ],
+      "answer": 240,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "11\u00d796",
+      "options": [
+        1036,
+        1056,
+        1096
+      ],
+      "answer": 1056,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "15\u00d746",
+      "options": [
+        690,
+        710,
+        650
+      ],
+      "answer": 690,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "43\u00d722",
+      "options": [
+        976,
+        946,
+        906
+      ],
+      "answer": 946,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "40\u00d774",
+      "options": [
+        2990,
+        3000,
+        2960
+      ],
+      "answer": 2960,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "81\u00d769",
+      "options": [
+        5619,
+        5529,
+        5589
+      ],
+      "answer": 5589,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "30\u00d762",
+      "options": [
+        1860,
+        1820,
+        1880
+      ],
+      "answer": 1860,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "97\u00d786",
+      "options": [
+        8322,
+        8402,
+        8342
+      ],
+      "answer": 8342,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "59\u00d713",
+      "options": [
+        807,
+        797,
+        767
+      ],
+      "answer": 767,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "67\u00d772",
+      "options": [
+        4824,
+        4884,
+        4794
+      ],
+      "answer": 4824,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "19\u00d720",
+      "options": [
+        320,
+        410,
+        380
+      ],
+      "answer": 380,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "66\u00d794",
+      "options": [
+        6184,
+        6244,
+        6204
+      ],
+      "answer": 6204,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "26\u00d798",
+      "options": [
+        2518,
+        2488,
+        2548
+      ],
+      "answer": 2548,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "93\u00d749",
+      "options": [
+        4557,
+        4587,
+        4617
+      ],
+      "answer": 4557,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "15\u00d716",
+      "options": [
+        270,
+        180,
+        240
+      ],
+      "answer": 240,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    },
+    {
+      "q": "69\u00d732",
+      "options": [
+        2208,
+        2148,
+        2188
+      ],
+      "answer": 2208,
+      "steps": [
+        "Decompose into equal sums leading to cancellations.",
+        "Combine resulting parts."
+      ],
+      "clue": "Shunyam: cancellation simplifies parts."
+    }
+  ],
+  "All Techniques Mix": [
+    {
+      "q": "55\u00b2",
+      "options": [
+        2975,
+        3125,
+        3025
+      ],
+      "answer": 3025,
+      "steps": [
+        "Split 55 as 5 and 5.",
+        "Compute 5\u00d7(5+1) = 30.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "103\u00d799",
+      "options": [
+        10247,
+        10397,
+        10197
+      ],
+      "answer": 10197,
+      "steps": [
+        "Deviations: 3, -1",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "95\u00b2",
+      "options": [
+        9025,
+        8950,
+        9050
+      ],
+      "answer": 9025,
+      "steps": [
+        "Split 95 as 9 and 5.",
+        "Compute 9\u00d7(9+1) = 90.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "101\u00d798",
+      "options": [
+        9798,
+        9898,
+        10048
+      ],
+      "answer": 9898,
+      "steps": [
+        "Deviations: 1, -2",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "61\u00d727",
+      "options": [
+        1637,
+        1647,
+        1597
+      ],
+      "answer": 1647,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "98\u00d798",
+      "options": [
+        9454,
+        9604,
+        9704
+      ],
+      "answer": 9604,
+      "steps": [
+        "Deviations: -2, -2",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "102\u00d799",
+      "options": [
+        10248,
+        9998,
+        10098
+      ],
+      "answer": 10098,
+      "steps": [
+        "Deviations: 2, -1",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "98\u00d7101",
+      "options": [
+        9848,
+        9798,
+        9898
+      ],
+      "answer": 9898,
+      "steps": [
+        "Deviations: -2, 1",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "35\u00b2",
+      "options": [
+        1200,
+        1225,
+        1325
+      ],
+      "answer": 1225,
+      "steps": [
+        "Split 35 as 3 and 5.",
+        "Compute 3\u00d7(3+1) = 12.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "34\u00d759",
+      "options": [
+        2016,
+        2006,
+        1956
+      ],
+      "answer": 2006,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "45\u00b2",
+      "options": [
+        2025,
+        2100,
+        1975
+      ],
+      "answer": 2025,
+      "steps": [
+        "Split 45 as 4 and 5.",
+        "Compute 4\u00d7(4+1) = 20.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "87\u00d796",
+      "options": [
+        8362,
+        8402,
+        8352
+      ],
+      "answer": 8352,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "45\u00b2",
+      "options": [
+        2000,
+        2100,
+        2025
+      ],
+      "answer": 2025,
+      "steps": [
+        "Split 45 as 4 and 5.",
+        "Compute 4\u00d7(4+1) = 20.",
+        "Right = 25; combine -> result"
+      ],
+      "clue": "Ekadhikena: useful for squaring numbers ending with 5."
+    },
+    {
+      "q": "97\u00d799",
+      "options": [
+        9603,
+        9803,
+        9553
+      ],
+      "answer": 9603,
+      "steps": [
+        "Deviations: -3, -1",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "97\u00d796",
+      "options": [
+        9312,
+        9512,
+        9362
+      ],
+      "answer": 9312,
+      "steps": [
+        "Deviations: -3, -4",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "103\u00d7102",
+      "options": [
+        10656,
+        10506,
+        10406
+      ],
+      "answer": 10506,
+      "steps": [
+        "Deviations: 3, 2",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "57\u00d752",
+      "options": [
+        2914,
+        2944,
+        2964
+      ],
+      "answer": 2964,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    },
+    {
+      "q": "98\u00d7101",
+      "options": [
+        9898,
+        9798,
+        9848
+      ],
+      "answer": 9898,
+      "steps": [
+        "Deviations: -2, 1",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "101\u00d797",
+      "options": [
+        9797,
+        9697,
+        9647
+      ],
+      "answer": 9797,
+      "steps": [
+        "Deviations: 1, -3",
+        "Left = base + sum(deviations)",
+        "Right = product of deviations"
+      ],
+      "clue": "Nikhilam: use deviations from 100 (or base)."
+    },
+    {
+      "q": "35\u00d736",
+      "options": [
+        1210,
+        1240,
+        1260
+      ],
+      "answer": 1260,
+      "steps": [
+        "Multiply crosswise and vertically.",
+        "Sum partials appropriately."
+      ],
+      "clue": "Urdhva Tiryagbhyam: crosswise multiplication."
+    }
+  ]
+}

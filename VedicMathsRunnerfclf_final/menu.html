@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VedicMathsRunner - Select</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="center-screen">
+  <div class="card">
+    <h1>VedicMathsRunner</h1>
+    <h3>Choose Character</h3>
+    <div id="chars" class="select-row"></div>
+    <h3>Choose Technique</h3>
+    <select id="tech"></select>
+    <div id="clue" class="clue"></div>
+    <div style="margin-top:16px;text-align:center">
+      <button id="startBtn" class="big">Start Game</button>
+    </div>
+  </div>
+</div>
+<script>
+const chars = ['assets/characters/char1.png','assets/characters/char2.png','assets/characters/char3.png'];
+const charsDiv = document.getElementById('chars');
+chars.forEach((c,i)=>{
+  const d = document.createElement('div'); d.className='char-select'; d.innerHTML = '<img src="'+c+'"><div>Char '+(i+1)+'</div>';
+  d.onclick = ()=>{ document.querySelectorAll('.char-select').forEach(x=>x.classList.remove('selected')); d.classList.add('selected'); localStorage.setItem('vmr_char', i); };
+  if(i===0) d.classList.add('selected'), localStorage.setItem('vmr_char', 0);
+  charsDiv.appendChild(d);
+});
+// load techniques
+fetch('vedic_questions.json').then(r=>r.json()).then(j=>{ window._Q=j; const tech = document.getElementById('tech'); Object.keys(j).forEach(k=>{ const o=document.createElement('option'); o.value=k; o.textContent=k; tech.appendChild(o); }); tech.onchange=()=>{ const q=j[tech.value] && j[tech.value][0]; document.getElementById('clue').innerText = q ? q.clue : ''; localStorage.setItem('vmr_tech', tech.value); }; tech.value = localStorage.getItem('vmr_tech') || tech.options[0].value; tech.onchange(); });
+document.getElementById('startBtn').onclick = ()=>{ const char = localStorage.getItem('vmr_char'); const tech = document.getElementById('tech').value; if(char===null){ alert('Select a character'); return;} localStorage.setItem('vmr_char', char); localStorage.setItem('vmr_tech', tech); window.location='index.html'; };
+</script>
+</body></html>

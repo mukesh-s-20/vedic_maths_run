@@ -1,0 +1,17 @@
+
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#87ceeb;overflow:hidden}
+.center-screen{display:flex;align-items:center;justify-content:center;min-height:100vh}
+.card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.15);width:360px;text-align:center}
+.select-row{display:flex;gap:10px;justify-content:center;margin:10px 0}
+.char-select{width:90px;height:110px;border:2px solid #ddd;border-radius:8px;padding:6px;cursor:pointer;background:#fefefe;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.char-select.selected{outline:3px solid #f39c12}
+.char-select img{width:80px;height:80px;object-fit:cover;border-radius:6px}
+.big{padding:10px 18px;border-radius:8px;background:#2a9d8f;color:#fff;border:none;font-size:16px;cursor:pointer}
+.big:hover{opacity:0.95}
+.hud{position:fixed;left:10px;top:10px;z-index:30;background:rgba(255,255,255,0.9);padding:8px;border-radius:8px;display:flex;gap:8px;align-items:center}
+.hud .small{margin-left:12px;padding:6px 8px;border-radius:6px;border:none;background:#f39c12;color:#fff;cursor:pointer}
+#game{position:fixed;left:0;top:0;right:0;bottom:0;z-index:1}
+.modal{position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;z-index:50}
+.modal-content{background:#fff;padding:16px;border-radius:10px;width:90%;max-width:520px}
+.option{display:block;padding:10px;margin:8px 0;background:#f0f0f0;border-radius:6px;cursor:pointer}
+#hint{margin-top:10px;background:#fff3cd;padding:10px;border-radius:6px;border:1px solid #ffeeba;margin-top:8px}
